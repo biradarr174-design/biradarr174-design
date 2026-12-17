@@ -38,3 +38,10 @@ I cleaned **7,043 customer records** in Power Query and wrote DAX measures for c
 | Excel | Validate data, match records with lookups and summarize results with PivotTables |
 | Power BI | Clean data in Power Query, model relationships and calculate KPIs with DAX |
 | Tableau | Build calculated fields, interactive filters and dashboards |
+
+
+## Certifications
+
+- **Data Analyst — NASSCOM / FutureSkills Prime** · Gold, 90% · December 2026
+- **Data Analyst — ExcelR** · July 2026
+- **[SQL — HackerRank](https://www.hackerrank.com/certificates/iframe/69158a220ce7)** · July 2026
